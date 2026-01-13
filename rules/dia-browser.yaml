@@ -4,3 +4,6 @@ domain_set:
 domain_suffix_set:
   - "launchdarkly.com"
   - "diabrowser.engineering"
+  - "diabrowser.com"
+keywords:
+  - "dia"
