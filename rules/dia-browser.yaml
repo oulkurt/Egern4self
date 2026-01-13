@@ -1,0 +1,6 @@
+no_resolve: true
+domain_set:
+  - "api.segment.io"
+domain_suffix_set:
+  - "launchdarkly.com"
+  - "diabrowser.engineering"
