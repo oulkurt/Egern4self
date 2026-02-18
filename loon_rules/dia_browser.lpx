@@ -1,0 +1,5 @@
+[Rule]
+DOMAIN-SUFFIX,account.diabrowser.engineering
+DOMAIN-SUFFIX,ai-service.diabrowser.engineering
+DOMAIN-SUFFIX,clientstream.launchdarkly.com
+DOMAIN-SUFFIX,releases.diabrowser.com
