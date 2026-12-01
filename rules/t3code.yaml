@@ -1,0 +1,5 @@
+no_resolve: true
+domain_suffix_set:
+  - "t3coderelay.com"
+  - "t3.codes"
+  - "argotunnel.com"
